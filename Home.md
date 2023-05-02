@@ -1,7 +1,7 @@
 
 # Music Genre Classification
 
-### Project Created By [Jack Kelly](https://github.com/jkelly423), [Zad Khan](https://github.com/zadkhan), [Luke Gries](https://github.com/ljgries), and [Dylan Kiratli](https://github.com/dylank12)
+#### Project Created By [Jack Kelly](https://github.com/jkelly423), [Zad Khan](https://github.com/zadkhan), [Luke Gries](https://github.com/ljgries), and [Dylan Kiratli](https://github.com/dylank12)
 
 ## **Introduction**
 
